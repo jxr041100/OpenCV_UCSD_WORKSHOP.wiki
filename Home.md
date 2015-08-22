@@ -1,10 +1,5 @@
 Welcome to the OpenCV_UCSD_WORKSHOP wiki!
-OpenCV
-
-
-
-
-
+**Introduction to OpenCV **
 Dates:  AUG. 20 and AUG. 22
 Times: 7-9pm on 8/20, 1-4pm on 8/22
 Instructor: Jianfeng (Jeff) Ren
